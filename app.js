@@ -124,6 +124,7 @@ function tick() {
     $('#clock').textContent = local.toISOString().slice(11,19);
     timer.hidden = celebrating;
     $('#greeting').hidden = !celebrating;
+    if (celebrating) $('#greeting').textContent = local.getUTCFullYear();
     $('#title').textContent = celebrating ? 'С Новым годом!' : 'До Нового года';
     $('.hint').hidden = celebrating;
     $('.hint span').textContent = left <= 60000 ? 'Куранты уже идут' : 'Видео начнётся автоматически в 23:59';
@@ -175,11 +176,43 @@ function resize() {
     r: .5 + 1.8*Math.random()**2, phase: Math.random()*7
   }));
 }
+// Continue the fireworks for ten seconds after the film, behind the greeting.
+function fireworks(seconds) {
+  const w = canvas.clientWidth, h = canvas.clientHeight;
+  const radius = Math.min(w * .23, h * .19);
+  const colors = ['#ffce72','#83ceff','#ff7990','#ffe5a9'];
+  ctx.save();
+  ctx.globalCompositeOperation = 'lighter';
+  ctx.lineCap = 'round';
+  for (let j = 0; j < 15; j++) {
+    const age = seconds - j * .57;
+    if (age < 0 || age > 2) continue;
+    const x = w * (j % 2 ? .82 : .18) + radius * .35 * Math.sin(j * 5);
+    const y = h * (.28 + .14 * Math.cos(j * 2));
+    ctx.strokeStyle = colors[j % colors.length];
+    for (let k = 0; k < 88; k++) {
+      const angle = k * 2.4 + j;
+      const size = radius * Math.sqrt(1 - (k / 88) ** 2);
+      const dx = size * Math.cos(angle), dy = size * Math.sin(angle);
+      const start = Math.max(0, age - .12);
+      const a = 1 - Math.exp(-2.8 * start), b = 1 - Math.exp(-2.8 * age);
+      ctx.globalAlpha = (1 - age / 2) * (.66 + .3 * Math.cos(age * 20 + k));
+      ctx.lineWidth = k % 3 ? 1.5 : 2.6;
+      ctx.beginPath();
+      ctx.moveTo(x + a * dx, y + a * dy + radius * .19 * start ** 2);
+      ctx.lineTo(x + b * dx, y + b * dy + radius * .19 * age ** 2);
+      ctx.stroke();
+    }
+  }
+  ctx.restore();
+}
 function draw(t) {
   const dt = Math.min((t-previous)/1000 || 0, .06);
   previous = t;
   ctx.clearRect(0,0,canvas.width,canvas.height);
   if (!player.open) {
+    const sinceEnd = (Date.now() - target) / 1000 - 5;
+    if (sinceEnd >= 0 && sinceEnd < 10) fireworks(sinceEnd);
     ctx.fillStyle = '#fff';
     for (const f of flakes) {
       f.y += dt*(8 + 14*f.r);

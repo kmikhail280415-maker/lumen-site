@@ -24,7 +24,7 @@ h1:before,h1:after{content:"";width:.35em;height:.39em;background:#ffdb85;clip-p
 #timer small{color:#c7dcff;text-transform:uppercase;font-size:max(.84em,10px);font-weight:700;letter-spacing:.15em;padding-left:.15em}
 #timer i{display:grid;gap:1.1em;margin-top:-1.6em}
 #timer i:before,#timer i:after{content:"";width:.62em;height:.62em;background:#ffda85;border-radius:100%;box-shadow:0 0 12px #ffad41a8}
-#greeting{font-size:3em;margin:0}
+#greeting{font-size:8em;line-height:1.1;font-weight:700;letter-spacing:.04em;margin:0;color:#fff6dc;text-shadow:0 0 24px #ffbf5b70}
 .actions{gap:1em;margin-top:2.33em}
 button,#fallback{color:white;background:#081e48ba;backdrop-filter:blur(14px);border:1px solid #bed5ff66;min-height:3.35em;padding:0 1.55em;border-radius:55px;gap:.64em;font:650 max(14px,1.1em) Manrope,Arial,sans-serif;box-shadow:0 5px 18px #000e2938;cursor:pointer;transition:background .2s,transform .2s,filter .2s}
 button:hover{background:#224272ed;transform:translateY(-2px)}
@@ -49,7 +49,7 @@ video{width:100%;height:100%;display:block;object-fit:contain}
   .scene{background:linear-gradient(#000d2a 10%,#001136 50%,#063567)}
   .scene:before,.scene:after{content:"";position:absolute;inset:0;background:url(astana.png) center top/100% auto no-repeat;mask-image:linear-gradient(black 7%,transparent 19%)}
   .scene:after{background-position:bottom;background-size:100% 59%;mask-image:linear-gradient(transparent 52%,black 69%)}
-  h1{font-size:7.6em;margin:.28em 0 .25em}
+  h1{font-size:7.26em;margin:.28em 0 .25em}
   .actions{margin-top:3.4em}
   aside{bottom:18px;right:18px}
 }

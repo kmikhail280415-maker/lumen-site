@@ -8,8 +8,8 @@
   <title>До Нового года • Казахстан</title>
   <link rel="icon" href="kz.svg">
   <link rel="preload" as="font" href="font.ttf" type="font/ttf" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=salute">
+  <script src="app.js?v=salute" defer></script>
 </head>
 <body>
   <svg aria-hidden="true" class="icons" xmlns="http://www.w3.org/2000/svg">
@@ -33,7 +33,7 @@
       <div><b>00</b><small>Минут</small></div><i></i>
       <div><b>00</b><small>Секунд</small></div>
     </div>
-    <p id="greeting" lang="kk" hidden>Жаңа жылыңызбен!</p>
+    <p id="greeting" hidden></p>
     <div class="actions">
       <button id="preview" class="gold"><svg><use href="#play"/></svg>Смотреть куранты</button>
       <button id="sound"><svg><use href="#mute"/></svg><span>Включить звук</span></button>
@@ -45,10 +45,10 @@
     <button id="fullscreen" aria-label="На весь экран" class="round"><svg><use href="#expand"/></svg></button>
   </aside>
   <dialog id="player" aria-label="Новогодние куранты">
-    <video src="kuranty.mp4?v=spasskaya" preload="metadata" playsinline></video>
+    <video src="kuranty.mp4?v=salute" preload="metadata" playsinline></video>
     <button id="exit" aria-label="Закрыть видео" class="round"><svg><use href="#close"/></svg></button>
     <button id="listen"><svg><use href="#mute"/></svg><span>Включить звук</span></button>
-    <a id="fallback" href="kuranty.mp4?v=spasskaya" hidden>Открыть видео отдельно</a>
+    <a id="fallback" href="kuranty.mp4?v=salute" hidden>Открыть видео отдельно</a>
   </dialog>
 </body>
 </html>
