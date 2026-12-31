@@ -10,6 +10,8 @@
 
 ## Материалы
 
-[Видео](kuranty.mp4) — авторская анимация с зимним видом Астаны. Фоновая иллюстрация создана с помощью генератора изображений. В звуковой дорожке использована [запись кремлёвских курантов в полночь](https://freesound.org/people/Torror/sounds/265547/) пользователя Torror, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Сохранена высота звука, интервалы между ударами сокращены до одной секунды. Добавлено тиканье часов.
+[Видео](kuranty.mp4) смонтировано из архивной съёмки [«Kremlin Clock chimes in 2025»](https://commons.wikimedia.org/wiki/File:Kremlin_Clock_chimes_in_2025.webm). Автор — Управление пресс-службы и информации Президента Российской Федерации, [Kremlin.ru](http://kremlin.ru/events/president/news/76073), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Изменён порядок кадров, добавлены обратный отсчёт и поздравление, заменена звуковая дорожка, видео преобразовано в MP4.
 
-[Флаг Казахстана](https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg) — Wikimedia Commons. Шрифты Great Vibes и Manrope распространяются по SIL Open Font License, тексты лицензий находятся рядом с файлами шрифтов.
+Звучит [запись кремлёвских курантов в полночь](https://freesound.org/people/Torror/sounds/265547/) пользователя Torror, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Сохранена высота звука, интервалы между ударами сокращены до одной секунды. Добавлено тиканье часов.
+
+Фоновая иллюстрация сайта создана с помощью генератора изображений. [Флаг Казахстана](https://commons.wikimedia.org/wiki/File:Flag_of_Kazakhstan.svg) — Wikimedia Commons. Шрифты Great Vibes и Manrope распространяются по SIL Open Font License, тексты лицензий находятся рядом с файлами шрифтов.
